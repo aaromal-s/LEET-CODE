@@ -3,7 +3,7 @@
 Welcome to my personal LeetCode problem solutions repository! This repository tracks my problem-solving journey, categorized by topic with detailed explanations, clean code implementations, and complexity analyses.
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Aromal2486-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Aromal2486/)
-[![Solved](https://img.shields.io/badge/Problems%20Solved-117-brightgreen?style=for-the-badge)](https://leetcode.com/u/Aromal2486/)
+[![Solved](https://img.shields.io/badge/Problems%20Solved-118-brightgreen?style=for-the-badge)](https://leetcode.com/u/Aromal2486/)
 
 ---
 
@@ -12,9 +12,9 @@ Welcome to my personal LeetCode problem solutions repository! This repository tr
 | Metric | Count |
 | :--- | :---: |
 | 🟢 **Easy** | **82** |
-| 🟡 **Medium** | **26** |
+| 🟡 **Medium** | **27** |
 | 🔴 **Hard** | **9** |
-| **Total Tracked** | **117** |
+| **Total Tracked** | **118** |
 
 ---
 
@@ -29,5 +29,5 @@ Welcome to my personal LeetCode problem solutions repository! This repository tr
 | 🔍 **Binary Search** | 4 | [📁 Binary-Search](./Binary-Search/README.md) |
 | ⚡ **Bit Manipulation** | 2 | [📁 Bit-Manipulation](./Bit-Manipulation/README.md) |
 | ➗ **Math** | 9 | [📁 Math](./Math/README.md) |
-| 🌐 **Graphs** | 7 | [📁 Graphs](./Graphs/README.md) |
+| 🌐 **Graphs** | 8 | [📁 Graphs](./Graphs/README.md) |
 | 🗄️ **Database (SQL)** | 48 | [📁 Database](./Database/README.md) |
